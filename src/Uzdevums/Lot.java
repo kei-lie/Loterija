@@ -19,7 +19,7 @@ public class Lot {
 			String[] darbibas = {"Lozēt", "Apskatīt lozes", "Apturēt"};
 			
 			do {
-				izvele = JOptionPane.showOptionDialog(null,"Izvēlies darbību: ", "Pokdatnis", 
+				izvele = JOptionPane.showOptionDialog(null,"Izvēlies darbību: ", "Loterija", 
 						JOptionPane.DEFAULT_OPTION, 
 						JOptionPane.INFORMATION_MESSAGE, null, darbibas, darbibas[0]);
 				switch(izvele) {
